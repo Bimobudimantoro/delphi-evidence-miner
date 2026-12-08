@@ -49,9 +49,11 @@ a second Delhi note, St. Louis, and Kaub >=75 cm (the last model run was still c
   public data (river gauges, weather forecasts) moved the forecaster too little to pay.
 - Scheduled catalysts are crowded: by the time we reacted to a release, the same
   forecasts had been submitted.
-- 9 feedback items were sent to the organisers (7 via the API, 2 via the web form),
-  e.g. settlementUpTo semantics versus the shared settlement pot, an opaque duplicate
-  reason, waitForSubmission defaulting to 5 minutes while grading can take ~30, and a
-  random idempotency key that is lost if the process is killed.
+- Feedback to the organisers: 7 items delivered through the API (visible via
+  GET /v1/feedback?mine=1) and 2 more sent through the competition web form on 7-8 Dec,
+  which do not appear in the API listing. Topics: settlementUpTo semantics versus the
+  shared settlement pot, the duplicate verdict offering no reason, waitForSubmission
+  defaulting to 5 minutes while grading takes ~30, a random Idempotency-Key that is
+  lost if the process is killed, and marketAddress being optional in the CLI.
 
 Source code is not published; this repository holds the project notes and results.
