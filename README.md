@@ -24,7 +24,7 @@ A person reviews and approves every draft before it is sent.
 
 ## Tooling
 Agent driven through Claude Code and OpenCode; research drafting with DeepSeek V4.1
-Flash (Fortytwo API, free tier with paid fallback), on public pages only.
+Flash via the Fortytwo API (free tier with paid fallback), on public pages only.
 - Fact-hunt pipeline that rejects calculations, stale facts, future dates and quotes
   not found in the source.
 - Monitors for scheduled catalysts: official statistics releases, a cabinet meeting,
